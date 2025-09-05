@@ -1,0 +1,48 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-color: #3dcde0;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+
+.imagem {
+  flex: 1;
+  padding-right: 30px;
+}
+
+.imagem img {
+  max-width: 80%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.container {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end; /* empurra o conteúdo para o lado direito */
+  align-items: center;       /* centraliza verticalmente */
+  padding: 40px;
+  background-color: #ecf0f1;
+}
+
+.texto {
+  max-width: 600px;          /* define uma largura máxima para compactar */
+  padding-left: 20px;
+}
+
+footer {
+  background-color: #3dcde0;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
